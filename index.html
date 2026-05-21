@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MedNova AI — Smart Healthcare Made Simple</title>
+  <meta name="description" content="AI-powered symptom analysis and healthcare guidance. Available 24/7." />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts: Syne (display) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- =========================================================
+       NAVBAR
+  ========================================================= -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <!-- Logo -->
+      <a href="#" class="nav-logo">
+        <span class="logo-icon">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+            <rect width="28" height="28" rx="8" fill="#1B6FE8"/>
+            <path d="M14 6v16M6 14h16" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+        </span>
+        MedNova <span>AI</span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#chat">AI Demo</a></li>
+        <li><a href="#health">Health</a></li>
+        <li><a href="#why">Why Us</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+      </ul>
+
+      <!-- CTA Button -->
+      <a href="#chat" class="nav-cta">Try for Free</a>
+
+      <!-- Hamburger (mobile) -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- =========================================================
+       HERO SECTION
+  ========================================================= -->
+  <section class="hero" id="hero">
+    <!-- Background grid decoration -->
+    <div class="hero-bg-grid"></div>
+    <div class="hero-bg-glow"></div>
+
+    <div class="container hero-inner">
+      <!-- Left: Text content -->
+      <div class="hero-text">
+        <span class="hero-badge">
+          <span class="badge-dot"></span>
+          AI-Powered Healthcare Platform
+        </span>
+
+        <h1 class="hero-headline">
+          Smart Healthcare<br />
+          <span class="gradient-text">Assistant</span>
+        </h1>
+
+        <p class="hero-sub">
+          AI-powered symptom analysis and healthcare guidance.
+          Get instant insights, detect urgency levels, and connect
+          with the right specialists — all in seconds.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#chat" class="btn btn-primary">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <circle cx="8" cy="8" r="6" stroke="white" stroke-width="1.5"/>
+              <path d="M6 8l2 2 3-3" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Start Analysis
+          </a>
+          <a href="#features" class="btn btn-ghost">
+            Learn More
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+        <!-- Social proof -->
+        <div class="hero-proof">
+          <div class="proof-avatars">
+            <img src="assets/av1.svg" alt="user" />
+            <img src="assets/av2.svg" alt="user" />
+            <img src="assets/av3.svg" alt="user" />
+            <img src="assets/av4.svg" alt="user" />
+          </div>
+          <p><strong>50,000+</strong> people analyzed symptoms this month</p>
+        </div>
+      </div>
+
+      <!-- Right: Illustration card -->
+      <div class="hero-visual">
+        <div class="hero-card">
+          <!-- Pulse ring animation -->
+          <div class="pulse-ring"></div>
+
+          <!-- Mini stat chips -->
+          <div class="chip chip-1">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+              <path d="M1 7s2-4 6-4 6 4 6 4-2 4-6 4-6-4-6-4z" stroke="#1B6FE8" stroke-width="1.2"/>
+              <circle cx="7" cy="7" r="2" fill="#1B6FE8"/>
+            </svg>
+            AI Diagnosis Ready
+          </div>
+          <div class="chip chip-2">
+            <span class="dot-green"></span>
+            Analysis Complete
+          </div>
+
+          <!-- Medical illustration (SVG inline) -->
+          <div class="hero-illustration">
+            <svg viewBox="0 0 320 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Doctor silhouette base -->
+              <ellipse cx="160" cy="240" rx="100" ry="14" fill="#EEF4FF"/>
+              <!-- Body -->
+              <rect x="120" y="150" width="80" height="90" rx="12" fill="#C8D9F8"/>
+              <!-- Coat -->
+              <rect x="118" y="148" width="84" height="92" rx="13" fill="#E8F0FD" stroke="#C8D9F8" stroke-width="1.5"/>
+              <!-- Head -->
+              <circle cx="160" cy="128" r="30" fill="#FDDCB5"/>
+              <!-- Hair -->
+              <path d="M132 118 Q135 95 160 93 Q185 95 188 118" fill="#5C3D1E"/>
+              <!-- Eyes -->
+              <circle cx="152" cy="126" r="3" fill="#333"/>
+              <circle cx="168" cy="126" r="3" fill="#333"/>
+              <!-- Smile -->
+              <path d="M153 135 Q160 141 167 135" stroke="#C97B3A" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+              <!-- Stethoscope -->
+              <path d="M148 160 Q140 175 140 185 Q140 195 150 195 Q160 195 160 185" stroke="#1B6FE8" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+              <circle cx="150" cy="195" r="5" fill="#1B6FE8"/>
+              <!-- Cross on coat -->
+              <rect x="155" y="168" width="10" height="3" rx="1.5" fill="#1B6FE8"/>
+              <rect x="158.5" y="164.5" width="3" height="10" rx="1.5" fill="#1B6FE8"/>
+              <!-- Clipboard -->
+              <rect x="176" y="165" width="28" height="36" rx="4" fill="white" stroke="#C8D9F8" stroke-width="1.5"/>
+              <rect x="180" y="171" width="20" height="2" rx="1" fill="#C8D9F8"/>
+              <rect x="180" y="176" width="14" height="2" rx="1" fill="#C8D9F8"/>
+              <rect x="180" y="181" width="18" height="2" rx="1" fill="#C8D9F8"/>
+              <!-- ECG wave on bg -->
+              <path d="M40 200 L70 200 L80 175 L90 220 L100 170 L110 210 L130 210" stroke="#1B6FE8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.25"/>
+              <!-- Stars/sparkles -->
+              <circle cx="60" cy="100" r="3" fill="#93C5FD" opacity="0.7"/>
+              <circle cx="270" cy="80" r="4" fill="#BFDBFE" opacity="0.6"/>
+              <circle cx="50" cy="150" r="2" fill="#3B82F6" opacity="0.5"/>
+              <circle cx="280" cy="160" r="3" fill="#60A5FA" opacity="0.5"/>
+            </svg>
+          </div>
+
+          <!-- Bottom metric row -->
+          <div class="hero-metrics">
+            <div class="metric">
+              <span class="metric-val">98%</span>
+              <span class="metric-label">Accuracy</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric">
+              <span class="metric-val">&lt;5s</span>
+              <span class="metric-label">Analysis</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric">
+              <span class="metric-val">24/7</span>
+              <span class="metric-label">Available</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FEATURES SECTION
+  ========================================================= -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Platform Features</span>
+        <h2>Everything You Need for<br /><span class="gradient-text">Smarter Health Decisions</span></h2>
+        <p>Six core capabilities built to give you reliable, fast, and compassionate AI-powered health guidance.</p>
+      </div>
+
+      <div class="features-grid">
+        <!-- Feature Card 1 -->
+        <div class="feature-card" data-delay="0">
+          <div class="feature-icon blue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/>
+            </svg>
+          </div>
+          <h3>Symptom Checker</h3>
+          <p>Describe your symptoms in plain language and receive a structured analysis with possible causes and urgency levels.</p>
+          <span class="feature-tag">Core Feature</span>
+        </div>
+
+        <!-- Feature Card 2 -->
+        <div class="feature-card" data-delay="80">
+          <div class="feature-icon teal">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M8 12h8M8 8h5M3 5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5z"/>
+              <circle cx="16" cy="16" r="3" fill="currentColor" stroke="none" opacity="0.2"/>
+              <path d="M14.5 16h3M16 14.5v3" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <h3>AI Assistant</h3>
+          <p>Conversational AI trained on medical literature to answer your health questions with evidence-based guidance.</p>
+          <span class="feature-tag">AI Powered</span>
+        </div>
+
+        <!-- Feature Card 3 -->
+        <div class="feature-card featured" data-delay="160">
+          <div class="feature-icon red">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M12 9v4M12 17h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/>
+            </svg>
+          </div>
+          <h3>Emergency Detection</h3>
+          <p>Instantly flags high-risk symptoms that require immediate medical attention — with direct guidance on next steps.</p>
+          <span class="feature-tag">Critical Safety</span>
+          <div class="featured-ribbon">Most Important</div>
+        </div>
+
+        <!-- Feature Card 4 -->
+        <div class="feature-card" data-delay="240">
+          <div class="feature-icon purple">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+            </svg>
+          </div>
+          <h3>Health Tracking</h3>
+          <p>Monitor your wellness trends over time — heart rate, sleep quality, stress, and activity all in one dashboard.</p>
+          <span class="feature-tag">Wellness</span>
+        </div>
+
+        <!-- Feature Card 5 -->
+        <div class="feature-card" data-delay="320">
+          <div class="feature-icon green">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/>
+            </svg>
+          </div>
+          <h3>Doctor Recommendations</h3>
+          <p>Get matched with the right specialist based on your symptoms, location, and availability. No guesswork needed.</p>
+          <span class="feature-tag">Smart Matching</span>
+        </div>
+
+        <!-- Feature Card 6 -->
+        <div class="feature-card" data-delay="400">
+          <div class="feature-icon orange">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="12" cy="12" r="10"/>
+              <line x1="2" y1="12" x2="22" y2="12"/>
+              <path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/>
+            </svg>
+          </div>
+          <h3>Multilingual Support</h3>
+          <p>Communicate in your native language. MedNova AI supports 40+ languages for truly global health access.</p>
+          <span class="feature-tag">40+ Languages</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       AI CHAT DEMO
+  ========================================================= -->
+  <section class="chat-section" id="chat">
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-tag">Live Demo</span>
+        <h2>Try the <span class="gradient-text">AI Symptom Analyzer</span></h2>
+        <p>Describe your symptoms and get an instant AI-powered assessment. No sign-up required.</p>
+      </div>
+
+      <div class="chat-wrapper">
+        <!-- Left: Chat window -->
+        <div class="chat-window">
+          <div class="chat-header">
+            <div class="chat-avatar">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <circle cx="10" cy="10" r="9" fill="#1B6FE8"/>
+                <path d="M10 5v10M5 10h10" stroke="white" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div>
+              <strong>MedNova AI</strong>
+              <span class="online-badge"><span class="dot-green"></span>Online</span>
+            </div>
+            <div class="chat-header-right">
+              <span class="encrypted-badge">🔒 Secure</span>
+            </div>
+          </div>
+
+          <!-- Messages area -->
+          <div class="chat-messages" id="chatMessages">
+            <!-- Initial AI message -->
+            <div class="message ai-message">
+              <div class="msg-avatar">AI</div>
+              <div class="msg-bubble">
+                <p>Hello! I'm MedNova AI. 👋 Please describe your symptoms in detail and I'll provide an analysis. Remember: this is for informational purposes only and does not replace professional medical advice.</p>
+                <span class="msg-time">Just now</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Typing indicator (hidden by default) -->
+          <div class="typing-indicator" id="typingIndicator" style="display:none;">
+            <div class="msg-avatar">AI</div>
+            <div class="typing-dots">
+              <span></span><span></span><span></span>
+            </div>
+          </div>
+
+          <!-- Input area -->
+          <div class="chat-input-area">
+            <textarea
+              id="symptomInput"
+              class="chat-input"
+              placeholder="Describe your symptoms… e.g. 'I have a headache, fever, and feel tired for 2 days'"
+              rows="1"
+            ></textarea>
+            <button class="chat-send-btn" id="sendBtn" onclick="analyzeSymptoms()">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                <path d="M16 2L8 10M16 2L11 16l-3-6-6-3 14-5z" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+
+          <!-- Quick suggestion pills -->
+          <div class="quick-prompts">
+            <span class="prompt-label">Try:</span>
+            <button class="prompt-pill" onclick="setPrompt('I have a bad headache and fever for 2 days')">Headache &amp; Fever</button>
+            <button class="prompt-pill" onclick="setPrompt('I feel chest pain and shortness of breath')">Chest Pain</button>
+            <button class="prompt-pill" onclick="setPrompt('I have a sore throat and runny nose')">Cold Symptoms</button>
+          </div>
+        </div>
+
+        <!-- Right: Info panel -->
+        <div class="chat-info-panel">
+          <div class="info-card">
+            <div class="info-icon">🛡️</div>
+            <h4>Privacy First</h4>
+            <p>Your health data is never stored. All conversations are encrypted end-to-end.</p>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">⚡</div>
+            <h4>Instant Results</h4>
+            <p>Get your symptom analysis in under 5 seconds — available any time, day or night.</p>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">🩺</div>
+            <h4>Medical Disclaimer</h4>
+            <p>MedNova AI provides informational guidance only. Always consult a licensed physician for medical decisions.</p>
+          </div>
+          <!-- Risk level legend -->
+          <div class="risk-legend">
+            <h4>Risk Level Guide</h4>
+            <div class="risk-item low"><span class="risk-dot"></span>Low Risk — Monitor at home</div>
+            <div class="risk-item medium"><span class="risk-dot"></span>Medium Risk — See doctor soon</div>
+            <div class="risk-item high"><span class="risk-dot"></span>High Risk — Seek urgent care</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       HEALTH OVERVIEW
+  ========================================================= -->
+  <section class="health-overview" id="health">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Health Dashboard</span>
+        <h2>Your Personal <span class="gradient-text">Health Overview</span></h2>
+        <p>Track four key pillars of your wellbeing in one beautiful, at-a-glance dashboard.</p>
+      </div>
+
+      <div class="health-grid">
+        <!-- Heart Health -->
+        <div class="health-card" data-metric="82">
+          <div class="health-card-header">
+            <div class="health-icon heart">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+            </div>
+            <span class="health-label">Heart Health</span>
+          </div>
+          <div class="health-ring-wrap">
+            <svg class="health-ring" viewBox="0 0 80 80">
+              <circle cx="40" cy="40" r="32" class="ring-bg"/>
+              <circle cx="40" cy="40" r="32" class="ring-fill heart-ring" stroke-dasharray="201" stroke-dashoffset="201"/>
+            </svg>
+            <span class="health-val">82%</span>
+          </div>
+          <p class="health-status good">Excellent</p>
+          <p class="health-detail">Resting HR: 68 bpm</p>
+        </div>
+
+        <!-- Stress -->
+        <div class="health-card" data-metric="35">
+          <div class="health-card-header">
+            <div class="health-icon stress">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3M12 17h.01"/></svg>
+            </div>
+            <span class="health-label">Stress Level</span>
+          </div>
+          <div class="health-ring-wrap">
+            <svg class="health-ring" viewBox="0 0 80 80">
+              <circle cx="40" cy="40" r="32" class="ring-bg"/>
+              <circle cx="40" cy="40" r="32" class="ring-fill stress-ring" stroke-dasharray="201" stroke-dashoffset="201"/>
+            </svg>
+            <span class="health-val">35%</span>
+          </div>
+          <p class="health-status good">Low Stress</p>
+          <p class="health-detail">Cortisol: Normal</p>
+        </div>
+
+        <!-- Sleep -->
+        <div class="health-card" data-metric="74">
+          <div class="health-card-header">
+            <div class="health-icon sleep">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+            </div>
+            <span class="health-label">Sleep Quality</span>
+          </div>
+          <div class="health-ring-wrap">
+            <svg class="health-ring" viewBox="0 0 80 80">
+              <circle cx="40" cy="40" r="32" class="ring-bg"/>
+              <circle cx="40" cy="40" r="32" class="ring-fill sleep-ring" stroke-dasharray="201" stroke-dashoffset="201"/>
+            </svg>
+            <span class="health-val">74%</span>
+          </div>
+          <p class="health-status medium">Good</p>
+          <p class="health-detail">Avg: 7.2 hrs/night</p>
+        </div>
+
+        <!-- Activity -->
+        <div class="health-card" data-metric="61">
+          <div class="health-card-header">
+            <div class="health-icon activity">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <span class="health-label">Activity</span>
+          </div>
+          <div class="health-ring-wrap">
+            <svg class="health-ring" viewBox="0 0 80 80">
+              <circle cx="40" cy="40" r="32" class="ring-bg"/>
+              <circle cx="40" cy="40" r="32" class="ring-fill activity-ring" stroke-dasharray="201" stroke-dashoffset="201"/>
+            </svg>
+            <span class="health-val">61%</span>
+          </div>
+          <p class="health-status medium">Active</p>
+          <p class="health-detail">Steps: 6,120 today</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       WHY MEDNOVA AI
+  ========================================================= -->
+  <section class="why-section" id="why">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Why MedNova AI</span>
+        <h2>Healthcare That <span class="gradient-text">Works For You</span></h2>
+        <p>Trusted by tens of thousands of users globally for fast, reliable health guidance.</p>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-icon">⏰</div>
+          <div class="stat-number" data-target="24">0</div>
+          <div class="stat-suffix">/7</div>
+          <p>AI Support — Always available, never offline.</p>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">⚡</div>
+          <div class="stat-number" data-target="5">0</div>
+          <div class="stat-suffix">s</div>
+          <p>Symptom Analysis — Results in under 5 seconds.</p>
+        </div>
+        <div class="stat-card highlight">
+          <div class="stat-icon">🏥</div>
+          <div class="stat-number" data-target="50">0</div>
+          <div class="stat-suffix">K+</div>
+          <p>Monthly Users — Trusted by people worldwide.</p>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">🌐</div>
+          <div class="stat-number" data-target="40">0</div>
+          <div class="stat-suffix">+</div>
+          <p>Languages — Full multilingual healthcare access.</p>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">🎯</div>
+          <div class="stat-number" data-target="98">0</div>
+          <div class="stat-suffix">%</div>
+          <p>Accuracy — Validated against clinical datasets.</p>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">👨‍⚕️</div>
+          <div class="stat-number" data-target="500">0</div>
+          <div class="stat-suffix">+</div>
+          <p>Doctors — Connected specialist network globally.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       TESTIMONIALS
+  ========================================================= -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">User Reviews</span>
+        <h2>Loved by People <span class="gradient-text">Worldwide</span></h2>
+        <p>Real experiences from real users who trust MedNova AI for their health guidance.</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"MedNova AI caught my early flu symptoms before they got serious. The urgency rating was spot on — I visited my doctor right away."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar purple-av">SK</div>
+            <div>
+              <strong>Sarah K.</strong>
+              <span>Marketing Manager, NYC</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card featured-review">
+          <div class="stars">★★★★★</div>
+          <p>"As a parent of three, this tool has been invaluable. At 2AM when a child has a fever, the instant assessment gives me real peace of mind."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar blue-av">RP</div>
+            <div>
+              <strong>Raj P.</strong>
+              <span>Father &amp; Software Engineer, London</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">★★★★☆</div>
+          <p>"The multilingual support is incredible. I was traveling in Japan and could get health guidance in English even finding local doctors nearby."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar green-av">ML</div>
+            <div>
+              <strong>Marie L.</strong>
+              <span>Travel Blogger, France</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"The health dashboard helps me stay accountable. I've improved my sleep score from 52% to 74% in just two months using its daily insights."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar orange-av">JM</div>
+            <div>
+              <strong>James M.</strong>
+              <span>Fitness Coach, Toronto</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Trust badges -->
+      <div class="trust-bar">
+        <span>Trusted &amp; Secure</span>
+        <div class="trust-badges">
+          <span class="trust-badge">🔒 HIPAA Compliant</span>
+          <span class="trust-badge">✅ ISO 27001</span>
+          <span class="trust-badge">🏆 Healthcare AI Award 2024</span>
+          <span class="trust-badge">🌍 WHO Recognized</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       CTA BANNER
+  ========================================================= -->
+  <section class="cta-banner">
+    <div class="container cta-inner">
+      <div>
+        <h2>Ready to Take Control of Your Health?</h2>
+        <p>Join 50,000+ people who use MedNova AI for smarter healthcare decisions.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="#chat" class="btn btn-white">Start Free Analysis</a>
+        <a href="#features" class="btn btn-outline-white">Explore Features</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================= -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <!-- Brand column -->
+      <div class="footer-brand">
+        <a href="#" class="nav-logo footer-logo">
+          <span class="logo-icon">
+            <svg width="24" height="24" viewBox="0 0 28 28" fill="none">
+              <rect width="28" height="28" rx="8" fill="#1B6FE8"/>
+              <path d="M14 6v16M6 14h16" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </span>
+          MedNova <span>AI</span>
+        </a>
+        <p class="footer-tagline">Smart Healthcare Made Simple</p>
+        <p class="footer-desc">AI-powered symptom analysis and health guidance available 24/7. Trusted by 50,000+ users globally.</p>
+        <!-- Social Icons -->
+        <div class="social-icons">
+          <a href="#" aria-label="Twitter" class="social-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#" aria-label="LinkedIn" class="social-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram" class="social-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" aria-label="YouTube" class="social-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58 2.78 2.78 0 001.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.96A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Product links -->
+      <div class="footer-col">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="#features">Symptom Checker</a></li>
+          <li><a href="#chat">AI Assistant</a></li>
+          <li><a href="#health">Health Dashboard</a></li>
+          <li><a href="#">Doctor Connect</a></li>
+          <li><a href="#">Mobile App</a></li>
+        </ul>
+      </div>
+
+      <!-- Company links -->
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press Kit</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Partners</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact & Legal -->
+      <div class="footer-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="mailto:hello@mednova.ai">hello@mednova.ai</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2025 MedNova AI. All rights reserved. Not a substitute for professional medical advice.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+      <path d="M9 14V4M4 9l5-5 5 5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
